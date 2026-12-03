@@ -1,35 +1,60 @@
-/* PINK BARONGSAI — single place to manage all photos.
-   Use direct image URLs https://... or local paths assets/name.jpg.
-   Do not use album page links, login links, or markdown syntax. */
+/* PINK BARONGSAI — satu tempat untuk mengatur semua foto.
+   Gunakan URL gambar langsung https://... atau path lokal assets/nama.jpg.
+   Jangan pakai link halaman album, link login, atau tanda [ ] ( ). */
 const portfolioConfig = {
-  // CHANGE PHOTO URLS IN THIS SECTION
+  // GANTI URL FOTO DI BAGIAN INI
   photos: {
-    hero: "assets/gunung-pink.png", // main photo replacing hero mascot
-    heroBackground: "assets/gunung-pink.jpg", // subtle background photo on main page
+    hero: "assets/gunung-pink.png", // foto utama pengganti maskot hero
+    heroBackground: "assets/gunung-pink.jpg", // background foto tipis halaman utama
     profile: "https://files.catbox.moe/ozoqvf.jpg",
     portfolio1: "assets/barongsai-1.jpg",
     portfolio2: "assets/barongsai-2.jpg",
     portfolio3: "assets/barongsai-3.jpg",
     closing: "https://files.catbox.moe/0anopu.jpg"
   },
-  // Original photo from ZIP used as is; without altering face, clothing, or pose.
+  // Foto asli dari ZIP dipakai utuh; tidak mengubah wajah, pakaian, atau pose.
   photoAlt: {
-    profile: "Original photo of Feli Maulidina Azzahira",
-    closing: "Feli Maulidina Azzahira — opening notes of my journey in Software Engineering"
+    profile: "Foto asli Feli Maulidina Azzahira",
+    closing: "Feli Maulidina Azzahira — catatan awal perjalananku di RPL"
   },
-  // Decorations can also be replaced here.
+  // Dekorasi juga dapat diganti di sini.
   artwork: {
-    mascot: "assets/barongsai-mascot.png", // main hero mascot
-    friends: "assets/barongsai-friends.png" // three different characters, 3-column atlas
+    mascot: "assets/barongsai-mascot.png", // maskot utama hero
+    friends: "assets/barongsai-friends.png" // tiga karakter berbeda, atlas 3 kolom
   },
   contact: {
     email: "felimaulidina02@gmail.com",
-    instagram: "fell.and.fly_"
+    instagram: "fell.and.fly_",
+    whatsapp: "6285645851755"
   },
-  // All gallery/achievement photos are also managed via config.js.
-  achievements: []
+  // Semua foto galeri/prestasi juga diatur melalui config.js.
+  // ZIP awal belum berisi sertifikat; jangan menganggap thumbnail sebagai prestasi.
+  // Contoh setelah menaruh gambar di folder asset:
+  // { title: "Sertifikat pertamaku", url: "asset/prestasi1.jpg", alt: "Sertifikat Feli" }
+  achievements: [
+  {
+    "title": "Sertifikat Proyek Sumatif Tengah Semester",
+    "url": "assets/certificates/sts.jpg",
+    "alt": "Sertifikat Proyek Sumatif Tengah Semester"
+  },
+  {
+    "title": "Penghargaan Sains",
+    "url": "assets/certificates/science.jpg",
+    "alt": "Penghargaan Sains"
+  },
+  {
+    "title": "Introduction to HTML — SoloLearn",
+    "url": "assets/certificates/html.jpg",
+    "alt": "Introduction to HTML — SoloLearn"
+  },
+  {
+    "title": "Introduction to CSS — SoloLearn",
+    "url": "assets/certificates/css.jpg",
+    "alt": "Introduction to CSS — SoloLearn"
+  }
+]
 };
 window.portfolioConfig = portfolioConfig;
-// Compatibility with previous contact settings.
+// Kompatibilitas dengan pengaturan kontak project sebelumnya.
 window.PORTFOLIO_CONTACT = portfolioConfig.contact;
 window.PORTFOLIO_PROFILE = { imageUrl: portfolioConfig.photos.profile, imageAlt: portfolioConfig.photoAlt.profile };
